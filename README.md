@@ -1,2 +1,0 @@
-# portfolio
-# CedricRan.github.io

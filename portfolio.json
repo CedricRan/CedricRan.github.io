@@ -1,0 +1,121 @@
+{
+  "site": {
+    "title": "Cedric Randrianarisoa – Développeur Python",
+    "description": "Portfolio de Cedric Randrianarisoa, développeur Python à Antananarivo : applications web, API et intelligence artificielle."
+  },
+  "profile": {
+    "name": "RANDRIANARISOA Herintsaina Steve Cedric",
+    "brand": "Cedric R.",
+    "role": "Développeur Python",
+    "location": "Antananarivo, Madagascar",
+    "tagline": "Je crée des applications web et des solutions d'intelligence artificielle qui simplifient le quotidien des entreprises.",
+    "photo": "",
+    "links": [
+      { "label": "Télécharger mon CV", "url": "cv.pdf" },
+      { "label": "GitHub", "url": "https://github.com/CedricRan" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/cedric-randrianarisoa/" }
+    ]
+  },
+  "projects": {
+    "title": "Projets sélectionnés",
+    "items": [
+      {
+        "title": "AINGANA",
+        "type": "Application web",
+        "image": "aingana-screenshot.png",
+        "problem": "À Antananarivo, les embouteillages font perdre du temps et de l'argent à tout le monde.",
+        "role": "J'ai développé une application web qui calcule le meilleur trajet pour se déplacer dans la ville, en utilisant les données de circulation en temps réel.",
+        "result": "Les habitants peuvent choisir un meilleur trajet et se déplacer plus facilement, ce qui aide aussi à mieux répartir la circulation.",
+        "tech": ["HTML", "CSS", "JavaScript", "FastAPI", "Supabase", "OpenStreetMap", "Redis", "Docker"],
+        "links": [
+          { "label": "Démo en ligne", "url": "https://aingana-v2.onrender.com/" },
+          { "label": "Code source", "url": "https://github.com/CedricRan/AINGANA-V2" }
+        ]
+      },
+      {
+        "title": "Gestion de stock",
+        "type": "Application web",
+        "image": "none.png",
+        "problem": "Mal gérer son stock coûte cher : produits en rupture d'un côté, invendus qui s'accumulent de l'autre.",
+        "role": "J'ai conçu un outil qui estime la demande à venir pour chaque produit, afin d'aider à décider quoi commander et en quelle quantité.",
+        "result": "Le stock devient plus simple à suivre et les pertes sont plus faciles à éviter.",
+        "tech": ["Python", "FastAPI", "Elasticsearch", "NumPy", "pandas", "Matplotlib"],
+        "links": [
+          { "label": "Code source", "url": "https://github.com/CedricRan/Gestion-de-Stock" }
+        ]
+      },
+      {
+        "title": "Manuscript detection",
+        "type": "Application de bureau",
+        "image": "",
+        "problem": "Identifier des manuscrits et les classer à la main prend beaucoup de temps.",
+        "role": "J'ai construit un modèle de détection de manuscrits entièrement from scratch, pour automatiser l'identification et le classement.",
+        "result": "Le modèle reconnaît et classe les manuscrits tout seul, ce qui fait gagner un temps précieux.",
+        "tech": ["Python", "NumPy", "MNIST"],
+        "links": []
+      },
+      {
+        "title": "A_meubler",
+        "type": "API",
+        "image": "",
+        "problem": "Trouver les bons meubles demande beaucoup de recherches, et l'on y perd facilement du temps et de l'argent.",
+        "role": "J'ai développé une API qui recommande des meubles selon les goûts et les besoins de chaque personne, grâce à des algorithmes de recommandation.",
+        "result": "Les utilisateurs trouvent plus vite des meubles qui leur correspondent, et leurs achats deviennent plus simples.",
+        "tech": ["Python", "FastAPI", "Hugging Face Transformers", "Swagger"],
+        "links": []
+      }
+    ]
+  },
+  "skills": {
+    "title": "Savoir-faire",
+    "groups": [
+      {
+        "title": "Développement web",
+        "items": ["HTML", "CSS", "JavaScript", "React", "Next.js", "Tailwind CSS", "FastAPI", "Supabase"]
+      },
+      {
+        "title": "Intelligence artificielle",
+        "items": ["Python", "NumPy", "pandas", "Matplotlib", "scikit-learn", "TensorFlow", "PyTorch"]
+      },
+      {
+        "title": "Langues",
+        "items": ["Malagasy", "Français", "Anglais"]
+      }
+    ]
+  },
+  "about": {
+    "title": "À propos",
+    "text": [
+      "Je suis développeur Python, passionné par la création d'applications web et par l'intelligence artificielle.",
+      "J'aime comprendre un problème en profondeur avant de coder, puis construire une solution simple et utile pour ceux qui s'en serviront. Mon objectif : mettre mes compétences au service des entreprises."
+    ]
+  },
+  "journey": {
+    "title": "Parcours",
+    "items": [
+      {
+        "years": "Juillet 2026 – Août 2026",
+        "title": "Stagiaire",
+        "place": "Innov'art XD",
+        "type": "Expérience",
+        "text": "Conception d'une API qui aide à meubler les maisons grâce à l'intelligence artificielle."
+      },
+      {
+        "years": "2024 – 2026",
+        "title": "Licence en informatique",
+        "place": "GE-IT Andranomena",
+        "type": "Formation",
+        "text": "Acquerir un base solide en programmation, en développement web et en intelligence artificielle."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Un projet en tête ? Parlons-en.",
+    "text": "Je réponds en général sous quelques jours.",
+    "email": "herintsainastevecedric@gmail.com",
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/CedricRan" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/cedric-randrianarisoa/" }
+    ]
+  }
+}
