@@ -55,13 +55,34 @@
         "links": []
       },
       {
-        "title": "A_meubler",
+        "title": "Recommandation de mobilier",
         "type": "API",
         "image": "",
         "problem": "Trouver les bons meubles demande beaucoup de recherches, et l'on y perd facilement du temps et de l'argent.",
         "role": "J'ai développé une API qui recommande des meubles selon les goûts et les besoins de chaque personne, grâce à des algorithmes de recommandation.",
         "result": "Les utilisateurs trouvent plus vite des meubles qui leur correspondent, et leurs achats deviennent plus simples.",
         "tech": ["Python", "FastAPI", "Hugging Face Transformers", "Swagger"],
+        "links": []
+      },
+      {
+        "title": "Achat automatisé",
+        "type": "Application web",
+        "image": "achat.png",
+        "problem": "Le processus d'achat dépend de la disponibilité en ligne du vendeur, ce qui peut retarder la transaction.",
+        "role": "Conception d'un système automatisant le processus d'achat, même lorsque le vendeur n'est pas connecté.",
+        "result": "Un service disponible en continu, capable de traiter les achats de manière autonome et de réduire les erreurs manuelles.",
+        "tech": ["Next.js", "React"],
+        "links": [
+        ]
+      },
+      {
+        "title": "Auto mobile",
+        "type": "Application mobile",
+        "image": "none.png",
+        "problem": "Les actions répétitives réalisées sur un téléphone prennent du temps et peuvent entraîner des erreurs.",
+        "role": "Développement d'une application mobile permettant de créer des automatisations à partir d'instructions simples rédigées en français.",
+        "result": "Les utilisateurs peuvent automatiser certaines actions sur leur téléphone grâce à des scénarios faciles à comprendre et à configurer.",
+        "tech": ["Kotlin"],
         "links": []
       }
     ]
@@ -72,6 +93,10 @@
       {
         "title": "Développement web",
         "items": ["HTML", "CSS", "JavaScript", "React", "Next.js", "Tailwind CSS", "FastAPI", "Supabase"]
+      },
+      {
+        "title": "Developpement mobile",
+        "items": ["kotlin"]
       },
       {
         "title": "Intelligence artificielle",
